@@ -54,7 +54,7 @@ struct SettingsView: View {
         ScrollView {
             VStack(alignment: .leading, spacing: 12) {
                 section("Панель") { panelSection }
-                section("История") { historySection }
+                section("История буфера обмена") { historySection }
                 section("Окна") { windowsSection }
                 section("Система") { systemSection }
                 footer
