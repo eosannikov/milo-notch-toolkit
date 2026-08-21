@@ -299,8 +299,11 @@ struct SettingsView: View {
     // MARK: - Футер
 
     /// Ссылка на главный сайт с UTM-метками — атрибуция лидов из приложения.
+    /// Кампания называет обе функции, ради которых приложение ставят: буфер обмена
+    /// и менеджер окон. Иначе в отчётах Метрики трафик из приложения выглядел бы
+    /// как чисто «буферный», хотя половина людей приходит за раскладкой окон.
     private static let siteURL = URL(string:
-        "https://okk-ai.ru/?utm_source=milo_toolkit&utm_medium=app&utm_campaign=macos_clipboard&utm_content=settings_footer")!
+        "https://okk-ai.ru/?utm_source=milo_toolkit&utm_medium=app&utm_campaign=macos_clipboard_windows&utm_content=settings_footer")!
 
     private var footer: some View {
         Button {
