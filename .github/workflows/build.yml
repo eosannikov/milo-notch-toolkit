@@ -1,0 +1,25 @@
+name: Сборка
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  build:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Версия Swift
+        run: swift --version
+
+      - name: Сборка (debug)
+        run: swift build -c debug
+
+      - name: Сборка (release)
+        run: swift build -c release
+
+      - name: Детерминированные проверки
+        run: swift run NotchClipSelfCheck

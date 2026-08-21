@@ -1,0 +1,12 @@
+# Сборки
+.build/
+dist/
+Assets/AppIcon.iconset/
+
+# Системные
+.DS_Store
+
+# Редакторы
+.idea/
+.vscode/
+*.swp

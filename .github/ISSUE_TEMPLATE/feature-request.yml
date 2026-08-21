@@ -1,0 +1,25 @@
+name: 💡 Идея
+description: Предложить функцию или изменение
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Опишите задачу, а не готовое решение. Что вы делаете сейчас и почему это неудобно —
+        по такому описанию получается решение лучше, чем «добавьте тумблер».
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Какую задачу это решает
+      placeholder: Копирую адреса из таблицы и каждый раз лезу мышью в другое окно...
+    validations:
+      required: true
+
+  - type: textarea
+    id: idea
+    attributes:
+      label: Как это могло бы работать
+      description: Необязательно
+    validations:
+      required: false

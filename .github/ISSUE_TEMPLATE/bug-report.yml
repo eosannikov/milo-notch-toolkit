@@ -1,0 +1,64 @@
+name: 🐛 Что-то сломалось
+description: Приложение ведёт себя не так, как написано в README
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: Что произошло
+      description: Коротко — что пошло не так и что вы ожидали увидеть
+      placeholder: Панель перестала выезжать после подключения внешнего монитора...
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Как повторить
+      description: По шагам, от запуска приложения
+      placeholder: |
+        1. Подключить внешний монитор
+        2. Навести курсор на вырез
+        3. Ничего не происходит
+    validations:
+      required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Где сломалось
+      options:
+        - Буфер обмена
+        - Плеер
+        - Окна (раскладка)
+        - Панель у выреза
+        - Настройки
+        - Установка
+        - Другое
+    validations:
+      required: true
+
+  - type: input
+    id: macos
+    attributes:
+      label: Версия macOS
+      placeholder: "26.2 или 15.4"
+    validations:
+      required: true
+
+  - type: input
+    id: mac
+    attributes:
+      label: Модель Mac
+      placeholder: MacBook Pro 14" M3, есть вырез
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: Версия приложения
+      description: Панель → Настройки → подвал
+      placeholder: "1.0.0"
+    validations:
+      required: true
