@@ -4,6 +4,7 @@
 
 # M.I.L.O. Toolkit — менеджер буфера обмена, плеер и раскладка окон в вырезе MacBook
 
+[![Сборка](https://github.com/eosannikov/milo-notch-toolkit/actions/workflows/build.yml/badge.svg)](https://github.com/eosannikov/milo-notch-toolkit/actions/workflows/build.yml)
 [![Последний релиз](https://img.shields.io/github/v/release/eosannikov/milo-notch-toolkit?label=версия&color=blue)](https://github.com/eosannikov/milo-notch-toolkit/releases/latest)
 [![Скачиваний](https://img.shields.io/github/downloads/eosannikov/milo-notch-toolkit/total?label=скачиваний&color=success)](https://github.com/eosannikov/milo-notch-toolkit/releases)
 [![Лицензия MIT](https://img.shields.io/badge/лицензия-MIT-green)](LICENSE)
