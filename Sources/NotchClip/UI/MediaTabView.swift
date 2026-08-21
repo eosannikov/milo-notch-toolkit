@@ -97,8 +97,16 @@ struct MediaTabView: View {
             }
         }
         .frame(width: 120, height: 120)
+        // .clipped() ОБЯЗАТЕЛЕН, и не ради красоты: contentMode .fill растягивает
+        // обложку по большей стороне, и у широкого кадра 16:9 она вылезает за рамку
+        // на ~46pt в каждую сторону. clipShape обрезает только рисунок, а хит-зона
+        // остаётся во всю ширину картинки — контент лежит поверх rail вкладок, и
+        // невидимый край обложки съедал клики по «Плееру» и «Настройкам».
+        .clipped()
         .clipShape(RoundedRectangle(cornerRadius: 10, style: .continuous))
         .shadow(color: .black.opacity(0.35), radius: 8)
+        // Обложка декоративная: на неё не нажимают, и в хит-тесте ей делать нечего.
+        .allowsHitTesting(false)
     }
 
     // MARK: - Прогресс и таймкоды
